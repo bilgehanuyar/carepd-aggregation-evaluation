@@ -9,7 +9,7 @@ Code, frozen analysis plans and aggregate results for a methodological evaluatio
 ## Quick start (about 2 minutes, CPU only)
 
 ```bash
-git clone https://github.com/<user>/carepd-aggregation-evaluation.git
+git clone https://github.com/bilgehanuyar/carepd-aggregation-evaluation.git
 cd carepd-aggregation-evaluation
 pip install -r requirements.txt   # only numpy, pandas, matplotlib are needed for quick mode
 jupyter nbconvert --to notebook --execute CARE_PD_Reproduce.ipynb --output executed.ipynb

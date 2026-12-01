@@ -1,0 +1,16 @@
+# Never commit clinical data or private derived files
+data/
+raw/
+*.pkl
+*.parquet
+*.npz
+PRIVATE_DO_NOT_SHARE/
+*_PRIVATE*
+oof/
+# Run outputs
+carepd_repro_work/
+executed*.ipynb
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

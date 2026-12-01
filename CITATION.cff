@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the CARE-PD dataset."
+title: "Subject-level aggregation and within-participant label variation in CARE-PD: code and aggregate results"
+type: software
+authors:
+  - family-names: Uyar
+    given-names: Bilgehan
+    orcid: "https://orcid.org/0009-0000-6557-7896"
+    affiliation: "Department of Electrical and Electronics Engineering, Ege University, İzmir, Türkiye"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - Parkinson's disease
+  - gait analysis
+  - MDS-UPDRS
+  - model evaluation
+  - repeated measurements
+  - aggregation
+references:
+  - type: data
+    title: "CARE-PD: A multi-site anonymized clinical dataset for Parkinson's disease gait assessment"
+    authors:
+      - family-names: Adeli
+        given-names: Vida
+      - name: "et al."
+    year: 2025
+    doi: "10.52202/085713-4391"

@@ -1,0 +1,17 @@
+{
+  "title": "Subject-level aggregation and within-participant label variation in CARE-PD: code and aggregate results",
+  "upload_type": "software",
+  "description": "Code, frozen analysis plans and aggregate results for a methodological evaluation of subject-level posterior aggregation in multi-site Parkinsonian gait-severity assessment (MDS-UPDRS 3.10) on the public CARE-PD benchmark. Contains no clinical data, labels or per-walk/per-participant predictions.",
+  "creators": [
+    {
+      "name": "Uyar, Bilgehan",
+      "affiliation": "Ege University",
+      "orcid": "0009-0000-6557-7896"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["Parkinson's disease", "gait analysis", "MDS-UPDRS", "model evaluation", "repeated measurements", "aggregation"],
+  "related_identifiers": [
+    {"identifier": "10.52202/085713-4391", "relation": "references", "resource_type": "dataset"}
+  ]
+}

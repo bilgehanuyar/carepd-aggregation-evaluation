@@ -1,0 +1,39 @@
+NOTE: a smoke run with Z3_B=20 was executed first (same code, after plan freeze); its outputs were overwritten by this B=1000 run.
+{
+ "criteria": {
+  "a_fidelity": true,
+  "b_SUBJ5_M7_below_M4": true,
+  "c_LOCO_not_above": true,
+  "d_mixed_loss_both": true
+ },
+ "verdict": "GO",
+ "plan_sha256": "a5370fc286224b1a46a9f3fd1d14d005941c55f08a9cae5c3d858a7231bad249",
+ "B": 1000,
+ "seed": 20261014
+}
+{
+ "F3_source": "imported official run.py",
+ "F3_functions_identical_on_200_random_inputs": true,
+ "config": {
+  "views": [
+   "side_glob"
+  ],
+  "reduce": "jointmean",
+  "tta": [
+   "orig"
+  ],
+  "tau": 0.5,
+  "subj_smooth": 1.0,
+  "center_lam": 0.9,
+  "nbr_smooth": 0.4,
+  "nbr_k": 5
+ },
+ "MIN_FOR_ADJUST": 8,
+ "F1_index_alignment": true,
+ "F1_feature_label_alignment": true,
+ "F2_max_centering_inconsistency": 8.392226877429465e-06,
+ "F2_pass": true,
+ "F1_pass": true
+}
+
+STDERR:

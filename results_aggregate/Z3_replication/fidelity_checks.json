@@ -1,0 +1,24 @@
+{
+  "F3_source": "imported official run.py",
+  "F3_functions_identical_on_200_random_inputs": true,
+  "config": {
+    "views": [
+      "side_glob"
+    ],
+    "reduce": "jointmean",
+    "tta": [
+      "orig"
+    ],
+    "tau": 0.5,
+    "subj_smooth": 1.0,
+    "center_lam": 0.9,
+    "nbr_smooth": 0.4,
+    "nbr_k": 5
+  },
+  "MIN_FOR_ADJUST": 8,
+  "F1_index_alignment": true,
+  "F1_feature_label_alignment": true,
+  "F2_max_centering_inconsistency": 8.392226877429465e-06,
+  "F2_pass": true,
+  "F1_pass": true
+}

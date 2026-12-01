@@ -1,0 +1,14 @@
+protocol,model,inductive,mF1_present,mF1_present_sd,n_seeds,QWK,F1_class3
+LOCO,bio_HGB,True,0.396,,1.0,0.452,0.276
+LOCO,bio_LR,True,0.32,,1.0,0.124,0.329
+LOCO,magf_focal,True,0.432,0.029,5.0,0.489,0.249
+LOCO,magf_focal_tc,False,0.506,0.029,5.0,0.585,0.239
+LOCO,majority,True,0.148,,1.0,0.0,0.0
+LOCO,speed_LR,True,0.481,,1.0,0.568,0.319
+SUBJ5,bio_HGB,True,0.592,0.08,5.0,0.607,0.572
+SUBJ5,bio_LR,True,0.538,0.033,3.0,0.581,0.45
+SUBJ5,cohort_prior,True,0.241,0.019,5.0,0.091,0.0
+SUBJ5,magf_focal,True,0.598,0.037,5.0,0.633,0.532
+SUBJ5,magf_focal_tc,False,0.576,0.049,5.0,0.605,0.506
+SUBJ5,majority,True,0.148,0.0,5.0,0.0,0.0
+SUBJ5,speed_LR,True,0.51,0.007,5.0,0.616,0.344

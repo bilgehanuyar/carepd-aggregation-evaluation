@@ -1,0 +1,48 @@
+{
+ "split_overlap_participants": 0,
+ "n_splits_checked": 29,
+ "each_walk_tested_exactly_once": true,
+ "csv_rows_checked": 126,
+ "csv_metric_mismatches": 0,
+ "mismatch_examples": [],
+ "mF1_03_on_cohort_with_perfect_predictions": {
+  "3DGait": {
+   "classes_present": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "perfect_pred_mF1_03": 1.0
+  },
+  "BMCLab": {
+   "classes_present": [
+    0,
+    1,
+    2
+   ],
+   "perfect_pred_mF1_03": 0.75
+  },
+  "PD-GaM": {
+   "classes_present": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "perfect_pred_mF1_03": 1.0
+  },
+  "T-SDU-PD": {
+   "classes_present": [
+    0,
+    1,
+    2
+   ],
+   "perfect_pred_mF1_03": 0.75
+  }
+ },
+ "bmclab_session_key_mismatch_count": 2,
+ "bmclab_session_key_mismatch_note": "walk-level entries removed for the public package (participant ID + medication state); full version in PRIVATE_DO_NOT_SHARE",
+ "walks_named_trimmed_count": 2,
+ "walks_named_trimmed_note": "walk-level entries removed for the public package (participant ID + medication state); full version in PRIVATE_DO_NOT_SHARE"
+}

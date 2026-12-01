@@ -1,0 +1,89 @@
+{
+  "B": 2000,
+  "seed": 20261015,
+  "n_primary": 8,
+  "primary_holm_sig": 6,
+  "primary_bh_sig": 7,
+  "per_test": {
+    "Z1 beta_mixed adj (cohort FE + log n), eligible cohorts | SUBJ5": {
+      "est": -0.1229,
+      "ci": [
+        -0.1759,
+        -0.0686
+      ],
+      "p": 0.0005,
+      "p_holm": 0.004,
+      "p_bh": 0.0008
+    },
+    "Z2 alignment A (mixed participants, all cohorts) | SUBJ5": {
+      "est": 0.1541,
+      "ci": [
+        0.1203,
+        0.1861
+      ],
+      "p": 0.0005,
+      "p_holm": 0.004,
+      "p_bh": 0.0008
+    },
+    "Z3 C3 mF1_present M7 - M4 | SUBJ5": {
+      "est": -0.1122,
+      "ci": [
+        -0.1678,
+        -0.0106
+      ],
+      "p": 0.014,
+      "p_holm": 0.042,
+      "p_bh": 0.0187
+    },
+    "Z3 acc M7 - M4, mixed participants | SUBJ5": {
+      "est": -0.1388,
+      "ci": [
+        -0.182,
+        -0.0977
+      ],
+      "p": 0.0005,
+      "p_holm": 0.004,
+      "p_bh": 0.0008
+    },
+    "Z1 beta_mixed adj (cohort FE + log n), eligible cohorts | LOCO": {
+      "est": -0.0567,
+      "ci": [
+        -0.1126,
+        -0.0066
+      ],
+      "p": 0.03,
+      "p_holm": 0.06,
+      "p_bh": 0.0343
+    },
+    "Z2 alignment A (mixed participants, all cohorts) | LOCO": {
+      "est": 0.0757,
+      "ci": [
+        0.0493,
+        0.105
+      ],
+      "p": 0.0005,
+      "p_holm": 0.004,
+      "p_bh": 0.0008
+    },
+    "Z3 C3 mF1_present M7 - M4 | LOCO": {
+      "est": -0.03,
+      "ci": [
+        -0.0787,
+        0.0319
+      ],
+      "p": 0.307,
+      "p_holm": 0.307,
+      "p_bh": 0.307
+    },
+    "Z3 acc M7 - M4, mixed participants | LOCO": {
+      "est": -0.1056,
+      "ci": [
+        -0.1586,
+        -0.0562
+      ],
+      "p": 0.0005,
+      "p_holm": 0.004,
+      "p_bh": 0.0008
+    }
+  }
+}

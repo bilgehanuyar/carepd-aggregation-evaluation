@@ -1,0 +1,459 @@
+check,source,column,manuscript_value,decimals,recomputed,abs_diff,status
+Table 2 SUBJ5 majority mF1,t2,mF1,0.148,3,0.148,0.0,PASS
+Table 2 SUBJ5 majority QWK,t2,qwk,0.0,3,0.0,0.0,PASS
+Table 2 SUBJ5 cohort_prior mF1,t2,mF1,0.241,3,0.241,0.0,PASS
+Table 2 SUBJ5 cohort_prior SD,t2,sd,0.019,3,0.019,0.0,PASS
+Table 2 SUBJ5 cohort_prior QWK,t2,qwk,0.091,3,0.091,0.0,PASS
+Table 2 SUBJ5 speed_LR mF1,t2,mF1,0.51,3,0.51,0.0,PASS
+Table 2 SUBJ5 speed_LR SD,t2,sd,0.007,3,0.007,0.0,PASS
+Table 2 SUBJ5 speed_LR QWK,t2,qwk,0.616,3,0.616,0.0,PASS
+Table 2 SUBJ5 bio_LR mF1,t2,mF1,0.538,3,0.538,0.0,PASS
+Table 2 SUBJ5 bio_LR SD,t2,sd,0.033,3,0.033,0.0,PASS
+Table 2 SUBJ5 bio_LR QWK,t2,qwk,0.581,3,0.581,0.0,PASS
+Table 2 SUBJ5 bio_HGB mF1,t2,mF1,0.592,3,0.592,0.0,PASS
+Table 2 SUBJ5 bio_HGB SD,t2,sd,0.08,3,0.08,0.0,PASS
+Table 2 SUBJ5 bio_HGB QWK,t2,qwk,0.607,3,0.607,0.0,PASS
+Table 2 SUBJ5 magf_focal mF1,t2,mF1,0.598,3,0.598,0.0,PASS
+Table 2 SUBJ5 magf_focal SD,t2,sd,0.037,3,0.037,0.0,PASS
+Table 2 SUBJ5 magf_focal QWK,t2,qwk,0.633,3,0.633,0.0,PASS
+Table 2 SUBJ5 magf_focal_tc mF1,t2,mF1,0.576,3,0.576,0.0,PASS
+Table 2 SUBJ5 magf_focal_tc SD,t2,sd,0.049,3,0.049,0.0,PASS
+Table 2 SUBJ5 magf_focal_tc QWK,t2,qwk,0.605,3,0.605,0.0,PASS
+Table 2 LOCO majority mF1,t2,mF1,0.148,3,0.148,0.0,PASS
+Table 2 LOCO majority QWK,t2,qwk,0.0,3,0.0,0.0,PASS
+Table 2 LOCO speed_LR mF1,t2,mF1,0.481,3,0.481,0.0,PASS
+Table 2 LOCO speed_LR QWK,t2,qwk,0.568,3,0.568,0.0,PASS
+Table 2 LOCO bio_LR mF1,t2,mF1,0.32,3,0.32,0.0,PASS
+Table 2 LOCO bio_LR QWK,t2,qwk,0.124,3,0.124,0.0,PASS
+Table 2 LOCO bio_HGB mF1,t2,mF1,0.396,3,0.396,0.0,PASS
+Table 2 LOCO bio_HGB QWK,t2,qwk,0.452,3,0.452,0.0,PASS
+Table 2 LOCO magf_focal mF1,t2,mF1,0.432,3,0.432,0.0,PASS
+Table 2 LOCO magf_focal SD,t2,sd,0.029,3,0.029,0.0,PASS
+Table 2 LOCO magf_focal QWK,t2,qwk,0.489,3,0.489,0.0,PASS
+Table 2 LOCO magf_focal_tc mF1,t2,mF1,0.506,3,0.506,0.0,PASS
+Table 2 LOCO magf_focal_tc SD,t2,sd,0.029,3,0.029,0.0,PASS
+Table 2 LOCO magf_focal_tc QWK,t2,qwk,0.585,3,0.585,0.0,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 estimate",z4,estimate,-0.123,3,-0.1229470163273002,5.2983672699805084e-05,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 lo",z4,ci_lo,-0.176,3,-0.175858735529196,0.0001412644708039812,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 hi",z4,ci_hi,-0.069,3,-0.0686186747051228,0.0003813252948772078,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 p",z4,p_boot_two_sided,0.0005,4,0.0005,0.0,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 p_Holm",z4,p_holm,0.004,3,0.004,0.0,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts SUBJ5 p_BH",z4,p_bh,0.001,3,0.0008,0.00019999999999999998,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO estimate",z4,estimate,-0.057,3,-0.0566521874543847,0.0003478125456152989,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO lo",z4,ci_lo,-0.113,3,-0.1125786641749531,0.0004213358250469007,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO hi",z4,ci_hi,-0.007,3,-0.0066094819490353,0.00039051805096469976,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO p",z4,p_boot_two_sided,0.03,3,0.03,0.0,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO p_Holm",z4,p_holm,0.06,3,0.06,0.0,PASS
+"Table 3 primary Z1 beta_mixed adj (cohort FE + log n), eligible cohorts LOCO p_BH",z4,p_bh,0.034,3,0.0342857142857142,0.00028571428571419477,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 estimate",z4,estimate,0.154,3,0.1541032539782091,0.00010325397820909465,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 lo",z4,ci_lo,0.12,3,0.1203063481250541,0.0003063481250541039,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 hi",z4,ci_hi,0.186,3,0.1861412046793381,0.00014120467933809167,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 p",z4,p_boot_two_sided,0.0005,4,0.0005,0.0,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 p_Holm",z4,p_holm,0.004,3,0.004,0.0,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) SUBJ5 p_BH",z4,p_bh,0.001,3,0.0008,0.00019999999999999998,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO estimate",z4,estimate,0.076,3,0.0756906314783967,0.00030936852160329265,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO lo",z4,ci_lo,0.049,3,0.0492964830940196,0.0002964830940195978,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO hi",z4,ci_hi,0.105,3,0.1050075032484987,7.503248498699766e-06,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO p",z4,p_boot_two_sided,0.0005,4,0.0005,0.0,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO p_Holm",z4,p_holm,0.004,3,0.004,0.0,PASS
+"Table 3 primary Z2 alignment A (mixed participants, all cohorts) LOCO p_BH",z4,p_bh,0.001,3,0.0008,0.00019999999999999998,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 estimate,z4,estimate,-0.112,3,-0.1121799401957611,0.00017994019576109133,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 lo,z4,ci_lo,-0.168,3,-0.1678018748880647,0.00019812511193531557,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 hi,z4,ci_hi,-0.011,3,-0.0105915762491428,0.0004084237508571991,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 p,z4,p_boot_two_sided,0.014,3,0.014,0.0,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 p_Holm,z4,p_holm,0.042,3,0.042,0.0,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 SUBJ5 p_BH,z4,p_bh,0.019,3,0.0186666666666666,0.0003333333333334007,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO estimate,z4,estimate,-0.03,3,-0.0300379438953653,3.794389536530135e-05,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO lo,z4,ci_lo,-0.079,3,-0.0786571124775522,0.0003428875224478073,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO hi,z4,ci_hi,0.032,3,0.031876670273395,0.00012332972660500374,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO p,z4,p_boot_two_sided,0.307,3,0.307,0.0,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO p_Holm,z4,p_holm,0.307,3,0.307,0.0,PASS
+Table 3 primary Z3 C3 mF1_present M7 - M4 LOCO p_BH,z4,p_bh,0.307,3,0.307,0.0,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 estimate",z4,estimate,-0.139,3,-0.1387974038340601,0.00020259616593990004,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 lo",z4,ci_lo,-0.182,3,-0.1819892486776476,1.0751322352398063e-05,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 hi",z4,ci_hi,-0.098,3,-0.0977189905426566,0.000281009457343398,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 p",z4,p_boot_two_sided,0.0005,4,0.0005,0.0,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 p_Holm",z4,p_holm,0.004,3,0.004,0.0,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants SUBJ5 p_BH",z4,p_bh,0.001,3,0.0008,0.00019999999999999998,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO estimate",z4,estimate,-0.106,3,-0.1055816939517988,0.0004183060482012002,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO lo",z4,ci_lo,-0.159,3,-0.1586065300353328,0.0003934699646672146,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO hi",z4,ci_hi,-0.056,3,-0.0562230714731045,0.00022307147310449832,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO p",z4,p_boot_two_sided,0.0005,4,0.0005,0.0,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO p_Holm",z4,p_holm,0.004,3,0.004,0.0,PASS
+"Table 3 primary Z3 acc M7 - M4, mixed participants LOCO p_BH",z4,p_bh,0.001,3,0.0008,0.00019999999999999998,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) SUBJ5 estimate",z4,estimate,-0.103,3,-0.1033567729531233,0.0003567729531233077,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) SUBJ5 lo",z4,ci_lo,-0.166,3,-0.1656983240318127,0.00030167596818730935,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) SUBJ5 hi",z4,ci_hi,-0.044,3,-0.0439242629415679,7.573705843209877e-05,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) SUBJ5 q_BH",z4,p_bh,0.002,3,0.002,0.0,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) LOCO estimate",z4,estimate,-0.016,3,-0.0162081946602976,0.00020819466029759967,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) LOCO lo",z4,ci_lo,-0.101,3,-0.1008785281158432,0.00012147188415680132,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) LOCO hi",z4,ci_hi,0.056,3,0.0556920716351535,0.0003079283648464992,PASS
+"Table 3 secondary Z1 beta_mixed adj, excl 3DGait (post-hoc in Z1) LOCO q_BH",z4,p_bh,0.78,2,0.7824,0.0023999999999999577,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) SUBJ5 estimate,z4,estimate,0.006,3,0.0055283600024937,0.00047163999750630004,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) SUBJ5 lo,z4,ci_lo,-0.016,3,-0.0164036834252537,0.00040368342525369874,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) SUBJ5 hi,z4,ci_hi,0.028,3,0.0275941951499727,0.0004058048500273012,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) SUBJ5 q_BH,z4,p_bh,0.78,2,0.7824,0.0023999999999999577,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) LOCO estimate,z4,estimate,0.002,3,0.002092275897112,9.227589711199987e-05,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) LOCO lo,z4,ci_lo,-0.028,3,-0.0281355294011543,0.00013552940115429957,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) LOCO hi,z4,ci_hi,0.032,3,0.0324437105262455,0.0004437105262454985,PASS
+Table 3 secondary Z1 mean dacc homogeneous participants (subject - walk accuracy) LOCO q_BH,z4,p_bh,0.88,2,0.8770000000000001,0.0029999999999998916,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait SUBJ5 estimate",z4,estimate,0.155,3,0.1545340959416442,0.0004659040583558094,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait SUBJ5 lo",z4,ci_lo,0.124,3,0.1236687747594183,0.0003312252405816979,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait SUBJ5 hi",z4,ci_hi,0.185,3,0.1852442201914688,0.00024422019146880247,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait SUBJ5 q_BH",z4,p_bh,0.002,3,0.0015,0.0005,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait LOCO estimate",z4,estimate,0.073,3,0.0726699815578391,0.0003300184421608926,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait LOCO lo",z4,ci_lo,0.048,3,0.0479663715699162,3.362843008380273e-05,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait LOCO hi",z4,ci_hi,0.101,3,0.1011185411050836,0.00011854110508359439,PASS
+"Table 3 secondary Z2 alignment A, excl 3DGait LOCO q_BH",z4,p_bh,0.002,3,0.0015,0.0005,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks SUBJ5 estimate",z4,estimate,-0.125,3,-0.1249319207032523,6.807929674769453e-05,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks SUBJ5 lo",z4,ci_lo,-0.179,3,-0.1785323044353021,0.00046769556469788975,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks SUBJ5 hi",z4,ci_hi,-0.056,3,-0.0561530203188967,0.00015302031889669748,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks SUBJ5 q_BH",z4,p_bh,0.002,3,0.0015,0.0005,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks LOCO estimate",z4,estimate,-0.041,3,-0.0412079743281281,0.00020797432812810074,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks LOCO lo",z4,ci_lo,-0.088,3,-0.0883921334497618,0.0003921334497618001,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks LOCO hi",z4,ci_hi,0.009,3,0.0088120443169335,0.00018795568306649926,PASS
+"Table 3 secondary Z3 C3 mF1_present M7 - M4, excl 3DGait walks LOCO q_BH",z4,p_bh,0.15,2,0.1515,0.0015000000000000013,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait SUBJ5 estimate",z4,estimate,-0.124,3,-0.1240312834285157,3.1283428515702094e-05,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait SUBJ5 lo",z4,ci_lo,-0.165,3,-0.1653550698499805,0.0003550698499804883,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait SUBJ5 hi",z4,ci_hi,-0.081,3,-0.0804985520076159,0.0005014479923841075,MANUSCRIPT_ROUNDING_DISCREPANCY
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait SUBJ5 q_BH",z4,p_bh,0.002,3,0.0015,0.0005,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait LOCO estimate",z4,estimate,-0.09,3,-0.0901318483698157,0.0001318483698157097,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait LOCO lo",z4,ci_lo,-0.144,3,-0.1439743742785664,2.5625721433580884e-05,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait LOCO hi",z4,ci_hi,-0.037,3,-0.0367575341548304,0.00024246584516959824,PASS
+"Table 3 secondary Z3 acc M7 - M4, mixed, excl 3DGait LOCO q_BH",z4,p_bh,0.003,3,0.0034285714285714,0.00042857142857140014,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants SUBJ5 estimate",z4,estimate,0.008,3,0.0078282151522839,0.00017178484771609992,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants SUBJ5 lo",z4,ci_lo,-0.042,3,-0.0420852616304166,8.526163041659707e-05,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants SUBJ5 hi",z4,ci_hi,0.055,3,0.0550989886731756,9.898867317559984e-05,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants SUBJ5 q_BH",z4,p_bh,0.82,2,0.8192727272727273,0.0007272727272726875,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants LOCO estimate",z4,estimate,0.096,3,0.0955713767405958,0.00042862325940419554,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants LOCO lo",z4,ci_lo,0.036,3,0.036483711485744,0.0004837114857440053,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants LOCO hi",z4,ci_hi,0.161,3,0.161085885719219,8.588571921899768e-05,PASS
+"Table 3 secondary Z3 acc M7 - M4, homogeneous participants LOCO q_BH",z4,p_bh,0.002,3,0.002,0.0,PASS
+Table 4 SUBJ5 primary: all mixed a_w,dec,a_w,0.572,3,0.5720482556288606,4.82556288606828e-05,PASS
+Table 4 SUBJ5 primary: all mixed a_s,dec,a_s,0.438,3,0.4384171825063547,0.00041718250635469634,PASS
+Table 4 SUBJ5 primary: all mixed M,dec,M,0.582,3,0.5821347620555796,0.00013476205557960697,PASS
+Table 4 SUBJ5 primary: all mixed a_w0,dec,a_w0,0.418,3,0.4179450016506513,5.499834934868941e-05,PASS
+Table 4 SUBJ5 primary: all mixed L,dec,L,0.134,3,0.1336310731225057,0.00036892687749431885,PASS
+Table 4 SUBJ5 primary: all mixed L_lo,dec,L_lo,0.099,3,0.0992050055156094,0.00020500551560939662,PASS
+Table 4 SUBJ5 primary: all mixed L_hi,dec,L_hi,0.169,3,0.168536681475683,0.0004633185243170246,PASS
+Table 4 SUBJ5 primary: all mixed L0,dec,L0,-0.02,3,-0.0204721808557035,0.00047218085570350024,PASS
+Table 4 SUBJ5 primary: all mixed L0_lo,dec,L0_lo,-0.04,3,-0.0397690462574703,0.0002309537425297034,PASS
+Table 4 SUBJ5 primary: all mixed L0_hi,dec,L0_hi,-0.001,3,-0.0009853022597938,1.4697740206200084e-05,PASS
+Table 4 SUBJ5 primary: all mixed CS,dec,CS,0.71,2,0.7058939084975463,0.004106091502453668,PASS
+Table 4 SUBJ5 primary: all mixed CS_lo,dec,CS_lo,0.57,2,0.5668499339817386,0.0031500660182613993,PASS
+Table 4 SUBJ5 primary: all mixed CS_hi,dec,CS_hi,0.87,2,0.8725823763201109,0.002582376320110935,PASS
+Table 4 SUBJ5 sens: excl 3DGait a_w,dec,a_w,0.583,3,0.5827969242533917,0.0002030757466082722,PASS
+Table 4 SUBJ5 sens: excl 3DGait a_s,dec,a_s,0.457,3,0.4570333039578405,3.330395784045814e-05,PASS
+Table 4 SUBJ5 sens: excl 3DGait M,dec,M,0.611,3,0.6107033749444767,0.000296625055523303,PASS
+Table 4 SUBJ5 sens: excl 3DGait a_w0,dec,a_w0,0.428,3,0.4282628283117474,0.0002628283117473984,PASS
+Table 4 SUBJ5 sens: excl 3DGait L,dec,L,0.126,3,0.1257636202955511,0.0002363797044488969,PASS
+Table 4 SUBJ5 sens: excl 3DGait L_lo,dec,L_lo,0.088,3,0.0880159936535711,1.5993653571105826e-05,PASS
+Table 4 SUBJ5 sens: excl 3DGait L_hi,dec,L_hi,0.163,3,0.1634355358067366,0.0004355358067365811,PASS
+Table 4 SUBJ5 sens: excl 3DGait L0,dec,L0,-0.029,3,-0.0287704756460931,0.0002295243539069021,PASS
+Table 4 SUBJ5 sens: excl 3DGait L0_lo,dec,L0_lo,-0.052,3,-0.0515578827415403,0.0004421172584596969,PASS
+Table 4 SUBJ5 sens: excl 3DGait L0_hi,dec,L0_hi,-0.008,3,-0.0079199371577461,8.006284225390084e-05,PASS
+Table 4 SUBJ5 sens: excl 3DGait CS,dec,CS,0.68,2,0.6767504556948493,0.0032495443051507866,PASS
+Table 4 SUBJ5 sens: excl 3DGait CS_lo,dec,CS_lo,0.51,2,0.5092522708691836,0.0007477291308164435,PASS
+Table 4 SUBJ5 sens: excl 3DGait CS_hi,dec,CS_hi,0.89,2,0.8890731444099704,0.000926855590029585,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts a_w,dec,a_w,0.48,3,0.4796614780592269,0.0003385219407731066,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts a_s,dec,a_s,0.38,3,0.3795380948518325,0.0004619051481675185,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts M,dec,M,0.573,3,0.5726279049831628,0.000372095016837104,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts a_w0,dec,a_w0,0.377,3,0.3766697715509326,0.00033022844906738236,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L,dec,L,0.1,3,0.1001233832073943,0.00012338320739430086,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L_lo,dec,L_lo,0.057,3,0.0566656898194715,0.00033431018052849926,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L_hi,dec,L_hi,0.149,3,0.1488461780933134,0.00015382190668658535,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L0,dec,L0,-0.003,3,-0.0028683233008998,0.00013167669910019988,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L0_lo,dec,L0_lo,-0.027,3,-0.0265401921382362,0.0004598078617637988,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts L0_hi,dec,L0_hi,0.023,3,0.023386899520456,0.0003868995204560008,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts CS,dec,CS,0.73,2,0.7276798372759314,0.002320162724068542,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts CS_lo,dec,CS_lo,0.5,2,0.496002059325924,0.003997940674075995,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts CS_hi,dec,CS_hi,1.04,2,1.0398020852539025,0.00019791474609753834,PASS
+Table 4 LOCO primary: all mixed a_w,dec,a_w,0.471,3,0.4708142317601091,0.00018576823989086,PASS
+Table 4 LOCO primary: all mixed a_s,dec,a_s,0.403,3,0.4027120583949501,0.00028794160504991284,PASS
+Table 4 LOCO primary: all mixed M,dec,M,0.582,3,0.5821347620555796,0.00013476205557960697,PASS
+Table 4 LOCO primary: all mixed a_w0,dec,a_w0,0.395,3,0.3951236002817123,0.0001236002817122661,PASS
+Table 4 LOCO primary: all mixed L,dec,L,0.068,3,0.0681021733651588,0.00010217336515878916,PASS
+Table 4 LOCO primary: all mixed L_lo,dec,L_lo,0.039,3,0.0389411735029457,5.882649705429843e-05,PASS
+Table 4 LOCO primary: all mixed L_hi,dec,L_hi,0.098,3,0.0979965658047376,3.434195262400075e-06,PASS
+Table 4 LOCO primary: all mixed L0,dec,L0,-0.008,3,-0.0075884581132379,0.0004115418867621,PASS
+Table 4 LOCO primary: all mixed L0_lo,dec,L0_lo,-0.022,3,-0.0221410092681476,0.0001410092681476023,PASS
+Table 4 LOCO primary: all mixed L0_hi,dec,L0_hi,0.005,3,0.0054737254135341,0.0004737254135340997,PASS
+Table 4 LOCO primary: all mixed CS,dec,CS,0.56,2,0.5642184689278738,0.0042184689278736975,PASS
+Table 4 LOCO primary: all mixed CS_lo,dec,CS_lo,0.39,2,0.388341505709035,0.0016584942909650402,PASS
+Table 4 LOCO primary: all mixed CS_hi,dec,CS_hi,0.83,2,0.8296378323863194,0.00036216761368057515,PASS
+Table 4 LOCO sens: excl 3DGait a_w,dec,a_w,0.473,3,0.4726191819375383,0.00038081806246165195,PASS
+Table 4 LOCO sens: excl 3DGait a_s,dec,a_s,0.413,3,0.4128945134888458,0.00010548651115416252,PASS
+Table 4 LOCO sens: excl 3DGait M,dec,M,0.611,3,0.6107033749444767,0.000296625055523303,PASS
+Table 4 LOCO sens: excl 3DGait a_w0,dec,a_w0,0.4,3,0.3999492003796992,5.0799620300800985e-05,PASS
+Table 4 LOCO sens: excl 3DGait L,dec,L,0.06,3,0.0597246684486924,0.00027533155130760045,PASS
+Table 4 LOCO sens: excl 3DGait L_lo,dec,L_lo,0.026,3,0.0255837537899759,0.0004162462100240974,PASS
+Table 4 LOCO sens: excl 3DGait L_hi,dec,L_hi,0.093,3,0.0925909609046814,0.00040903909531860017,PASS
+Table 4 LOCO sens: excl 3DGait L0,dec,L0,-0.013,3,-0.0129453131091467,5.4686890853299086e-05,PASS
+Table 4 LOCO sens: excl 3DGait L0_lo,dec,L0_lo,-0.03,3,-0.029709571416529,0.0002904285834709995,PASS
+Table 4 LOCO sens: excl 3DGait L0_hi,dec,L0_hi,0.002,3,0.0020517927113966,5.179271139659977e-05,PASS
+Table 4 LOCO sens: excl 3DGait CS,dec,CS,0.48,2,0.4758500025618511,0.004149997438148867,PASS
+Table 4 LOCO sens: excl 3DGait CS_lo,dec,CS_lo,0.26,2,0.2609801708511318,0.0009801708511317786,PASS
+Table 4 LOCO sens: excl 3DGait CS_hi,dec,CS_hi,0.77,2,0.771285569238683,0.0012855692386829487,PASS
+Table 4 LOCO sens: Z1-eligible cohorts a_w,dec,a_w,0.414,3,0.4143490756694555,0.00034907566945552304,PASS
+Table 4 LOCO sens: Z1-eligible cohorts a_s,dec,a_s,0.356,3,0.3564446936292064,0.0004446936292064052,PASS
+Table 4 LOCO sens: Z1-eligible cohorts M,dec,M,0.573,3,0.5726279049831628,0.000372095016837104,PASS
+Table 4 LOCO sens: Z1-eligible cohorts a_w0,dec,a_w0,0.363,3,0.3631273577776103,0.0001273577776103041,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L,dec,L,0.058,3,0.0579043820402491,9.561795975090298e-05,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L_lo,dec,L_lo,0.021,3,0.0207421926941328,0.0002578073058672019,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L_hi,dec,L_hi,0.099,3,0.0986268107112478,0.0003731892887521987,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L0,dec,L0,0.007,3,0.0066826641484039,0.00031733585159610025,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L0_lo,dec,L0_lo,-0.012,3,-0.0120227776608615,2.277766086149907e-05,PASS
+Table 4 LOCO sens: Z1-eligible cohorts L0_hi,dec,L0_hi,0.026,3,0.0260365001629168,3.6500162916799916e-05,PASS
+Table 4 LOCO sens: Z1-eligible cohorts CS,dec,CS,0.65,2,0.6495736655295667,0.0004263344704332761,PASS
+Table 4 LOCO sens: Z1-eligible cohorts CS_lo,dec,CS_lo,0.37,2,0.3648095266349869,0.005190473365013104,MANUSCRIPT_ROUNDING_DISCREPANCY
+Table 4 LOCO sens: Z1-eligible cohorts CS_hi,dec,CS_hi,1.4,2,1.39747929033282,0.002520709667179988,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts A,dec,A,0.103,3,0.1029917065082942,8.293491705793632e-06,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts A_lo,dec,A_lo,0.055,3,0.0552647667717489,0.0002647667717489005,PASS
+Table 4 SUBJ5 sens: Z1-eligible cohorts A_hi,dec,A_hi,0.149,3,0.1492726201464041,0.00027262014640411225,PASS
+Table 4 LOCO sens: Z1-eligible cohorts A,dec,A,0.051,3,0.0512217178918452,0.00022171789184520507,PASS
+Table 4 LOCO sens: Z1-eligible cohorts A_lo,dec,A_lo,0.012,3,0.0124436075885575,0.0004436075885575,PASS
+Table 4 LOCO sens: Z1-eligible cohorts A_hi,dec,A_hi,0.089,3,0.0893444790671514,0.0003444790671514042,PASS
+Sec 4.3 A SUBJ5 PD-GaM,byc,A,0.212,3,0.2122646700646641,0.00026467006466410203,PASS
+Sec 4.3 A_lo SUBJ5 PD-GaM,byc,A_lo,0.169,3,0.1694222247995002,0.0004222247995001871,PASS
+Sec 4.3 A_hi SUBJ5 PD-GaM,byc,A_hi,0.254,3,0.254380963818887,0.0003809638188869702,PASS
+Sec 4.3 A LOCO PD-GaM,byc,A,0.104,3,0.1035345676286106,0.0004654323713893932,PASS
+Sec 4.3 A_lo LOCO PD-GaM,byc,A_lo,0.071,3,0.0714042382160381,0.0004042382160381053,PASS
+Sec 4.3 A_hi LOCO PD-GaM,byc,A_hi,0.138,3,0.138363361634475,0.00036336163447497904,PASS
+Sec 4.3 A SUBJ5 BMCLab,byc,A,0.092,3,0.0916154735434381,0.00038452645656189555,PASS
+Sec 4.3 A_lo SUBJ5 BMCLab,byc,A_lo,0.019,3,0.0187619239805684,0.00023807601943159895,PASS
+Sec 4.3 A_hi SUBJ5 BMCLab,byc,A_hi,0.168,3,0.1678851192374666,0.00011488076253340918,PASS
+Sec 4.3 A LOCO BMCLab,byc,A,-0.0,3,-0.000479841351624,0.000479841351624,PASS
+Sec 4.3 A_lo LOCO BMCLab,byc,A_lo,-0.054,3,-0.0541218868189081,0.00012188681890810266,PASS
+Sec 4.3 A_hi LOCO BMCLab,byc,A_hi,0.071,3,0.0706641606204685,0.000335839379531494,PASS
+Sec 4.3 A SUBJ5 3DGait,byc,A,0.153,3,0.1528645833333333,0.00013541666666669339,PASS
+Sec 4.3 A LOCO 3DGait,byc,A,0.084,3,0.0843749999999999,0.0003749999999998893,PASS
+Sec 4.3 A by model SUBJ5 speed_LR,bym,A,0.139,3,0.1388103232307853,0.00018967676921471943,PASS
+Sec 4.3 A by model SUBJ5 bio_HGB,bym,A,0.17,3,0.169714623437973,0.0002853765620270121,PASS
+Sec 4.3 A by model LOCO bio_LR,bym,A,0.031,3,0.0309960003713724,3.99962862759895e-06,PASS
+Sec 4.3 A by model LOCO speed_LR,bym,A,0.131,3,0.131494293520868,0.0004942935208679944,PASS
+Table 5 SUBJ5 M1_walk_ind mF1,z3s,mF1_present,0.598,3,0.5983506204201907,0.00035062042019073925,PASS
+Table 5 SUBJ5 M1_walk_ind SD,z3s,mF1_present_sd,0.037,3,0.0365171083974287,0.0004828916025712976,PASS
+Table 5 SUBJ5 M1_walk_ind acc,z3s,acc,0.643,3,0.6433751270755677,0.00037512707556763836,PASS
+Table 5 SUBJ5 M2_subj_ind mF1,z3s,mF1_present,0.45,3,0.4496882372241968,0.00031176277580319267,PASS
+Table 5 SUBJ5 M2_subj_ind SD,z3s,mF1_present_sd,0.059,3,0.0592436808901495,0.00024368089014950578,PASS
+Table 5 SUBJ5 M2_subj_ind acc,z3s,acc,0.552,3,0.5521518129447645,0.00015181294476440677,PASS
+Table 5 SUBJ5 M3_walk_tc mF1,z3s,mF1_present,0.576,3,0.5761331379291054,0.00013313792910540911,PASS
+Table 5 SUBJ5 M3_walk_tc SD,z3s,mF1_present_sd,0.049,3,0.0491262151091861,0.00012621510918609663,PASS
+Table 5 SUBJ5 M3_walk_tc acc,z3s,acc,0.621,3,0.6205354117248391,0.0004645882751609376,PASS
+Table 5 SUBJ5 M4_walk_tc_qdiv mF1,z3s,mF1_present,0.558,3,0.557764066940803,0.00023593305919700214,PASS
+Table 5 SUBJ5 M4_walk_tc_qdiv SD,z3s,mF1_present_sd,0.033,3,0.0328198975740728,0.00018010242592720466,PASS
+Table 5 SUBJ5 M4_walk_tc_qdiv acc,z3s,acc,0.612,3,0.6124703490342257,0.0004703490342257144,PASS
+Table 5 SUBJ5 M5_subj_tc mF1,z3s,mF1_present,0.402,3,0.4016750354664228,0.0003249645335772211,PASS
+Table 5 SUBJ5 M5_subj_tc SD,z3s,mF1_present_sd,0.021,3,0.0211611421299123,0.0001611421299122992,PASS
+Table 5 SUBJ5 M5_subj_tc acc,z3s,acc,0.531,3,0.5307353439512029,0.00026465604879710725,PASS
+Table 5 SUBJ5 M6_subj_tc_qdiv mF1,z3s,mF1_present,0.458,3,0.4581584065838557,0.00015840658385568585,PASS
+Table 5 SUBJ5 M6_subj_tc_qdiv SD,z3s,mF1_present_sd,0.065,3,0.0650174843832647,1.7484383264695924e-05,PASS
+Table 5 SUBJ5 M6_subj_tc_qdiv acc,z3s,acc,0.516,3,0.5159606912910878,3.930870891222238e-05,PASS
+Table 5 SUBJ5 M7_shen_full mF1,z3s,mF1_present,0.446,3,0.4455841267450419,0.0004158732549581212,PASS
+Table 5 SUBJ5 M7_shen_full SD,z3s,mF1_present_sd,0.057,3,0.0569963533304797,3.6466695203032917e-06,PASS
+Table 5 SUBJ5 M7_shen_full acc,z3s,acc,0.524,3,0.52389020670959,0.00010979329041005403,PASS
+Table 5 LOCO M1_walk_ind mF1,z3s,mF1_present,0.432,3,0.4323245034217455,0.0003245034217455034,PASS
+Table 5 LOCO M1_walk_ind SD,z3s,mF1_present_sd,0.029,3,0.028554558910018,0.0004454410899820023,PASS
+Table 5 LOCO M1_walk_ind acc,z3s,acc,0.506,3,0.5062690613351406,0.0002690613351405968,PASS
+Table 5 LOCO M2_subj_ind mF1,z3s,mF1_present,0.31,3,0.3104891415670427,0.0004891415670427168,PASS
+Table 5 LOCO M2_subj_ind SD,z3s,mF1_present_sd,0.021,3,0.0205259866681431,0.0004740133318569019,PASS
+Table 5 LOCO M2_subj_ind acc,z3s,acc,0.439,3,0.4387665198237885,0.00023348017621149797,PASS
+Table 5 LOCO M3_walk_tc mF1,z3s,mF1_present,0.506,3,0.5064086680083753,0.00040866800837524586,PASS
+Table 5 LOCO M3_walk_tc SD,z3s,mF1_present_sd,0.029,3,0.0293159613777737,0.00031596137777369776,PASS
+Table 5 LOCO M3_walk_tc acc,z3s,acc,0.629,3,0.6290071162317858,7.1162317858419755e-06,PASS
+Table 5 LOCO M4_walk_tc_qdiv mF1,z3s,mF1_present,0.488,3,0.4881300150220582,0.00013001502205822746,PASS
+Table 5 LOCO M4_walk_tc_qdiv SD,z3s,mF1_present_sd,0.031,3,0.0313779530459759,0.000377953045975897,PASS
+Table 5 LOCO M4_walk_tc_qdiv acc,z3s,acc,0.611,3,0.6114537444933921,0.0004537444933920831,PASS
+Table 5 LOCO M5_subj_tc mF1,z3s,mF1_present,0.412,3,0.412299827463185,0.0002998274631850206,PASS
+Table 5 LOCO M5_subj_tc SD,z3s,mF1_present_sd,0.029,3,0.0288579703750726,0.00014202962492739987,PASS
+Table 5 LOCO M5_subj_tc acc,z3s,acc,0.548,3,0.5484920365977635,0.0004920365977634233,PASS
+Table 5 LOCO M6_subj_tc_qdiv mF1,z3s,mF1_present,0.436,3,0.4362301546363799,0.00023015463637987565,PASS
+Table 5 LOCO M6_subj_tc_qdiv SD,z3s,mF1_present_sd,0.06,3,0.0599299455691902,7.005443080979751e-05,PASS
+Table 5 LOCO M6_subj_tc_qdiv acc,z3s,acc,0.554,3,0.5537783802100983,0.00022161978990176134,PASS
+Table 5 LOCO M7_shen_full mF1,z3s,mF1_present,0.458,3,0.4580920711266928,9.207112669279427e-05,PASS
+Table 5 LOCO M7_shen_full SD,z3s,mF1_present_sd,0.049,3,0.0486702359910111,0.0003297640089889031,PASS
+Table 5 LOCO M7_shen_full acc,z3s,acc,0.575,3,0.5751270755676042,0.0001270755676042734,PASS
+Sec 4.4 LOCO 3DGait M7,z3s,mF1_present,0.474,3,0.4735882005824129,0.0004117994175870665,PASS
+Sec 4.4 LOCO 3DGait M4,z3s,mF1_present,0.525,3,0.5254612674840119,0.00046126748401187356,PASS
+Sec 4.4 LOCO BMCLab M7,z3s,mF1_present,0.651,3,0.65142753017652,0.0004275301765199746,PASS
+Sec 4.4 LOCO BMCLab M4,z3s,mF1_present,0.533,3,0.533173674845916,0.00017367484591601645,PASS
+Sec 4.4 LOCO PD-GaM M7,z3s,mF1_present,0.415,3,0.4147434675259833,0.00025653247401669077,PASS
+Sec 4.4 LOCO PD-GaM M4,z3s,mF1_present,0.531,3,0.530904424231464,9.5575768536027e-05,PASS
+Sec 4.4 LOCO T-SDU-PD M7,z3s,mF1_present,0.446,3,0.4455532046576608,0.00044679534233921236,PASS
+Sec 4.4 LOCO T-SDU-PD M4,z3s,mF1_present,0.464,3,0.4643921768459838,0.00039217684598374936,PASS
+Sec 4.4 contrast SUBJ5 C5_M7-M6,z3c,diff,-0.013,3,-0.0125742798388138,0.00042572016118619903,PASS
+Sec 4.4 contrast SUBJ5 C5_M7-M6 lo,z3c,lo,-0.036,3,-0.0364380817728351,0.00043808177283510136,PASS
+Sec 4.4 contrast SUBJ5 C5_M7-M6 hi,z3c,hi,0.018,3,0.0184816205315113,0.0004816205315113023,PASS
+Sec 4.4 contrast LOCO C5_M7-M6,z3c,diff,0.022,3,0.021861916490313,0.00013808350968699812,PASS
+Sec 4.4 contrast LOCO C5_M7-M6 lo,z3c,lo,-0.006,3,-0.0062119353682454,0.00021193536824540022,PASS
+Sec 4.4 contrast LOCO C5_M7-M6 hi,z3c,hi,0.054,3,0.0538185621425379,0.0001814378574621009,PASS
+Sec 4.4 contrast SUBJ5 C6_M6-M5,z3c,diff,0.056,3,0.0564833711174329,0.0004833711174329,PASS
+Sec 4.4 contrast LOCO C6_M6-M5,z3c,diff,0.024,3,0.0239303271731948,6.967282680520048e-05,PASS
+Sec 4.4 contrast SUBJ5 C4_M5-M3,z3c,diff,-0.174,3,-0.1744581024626826,0.00045810246268260246,PASS
+Sec 4.4 contrast LOCO C4_M5-M3,z3c,diff,-0.094,3,-0.0941088405451902,0.00010884054519019748,PASS
+Sec 4.4 contrast SUBJ5 C1_M2-M1,z3c,diff,-0.149,3,-0.1486623831959939,0.0003376168040060967,PASS
+Sec 4.4 contrast LOCO C1_M2-M1,z3c,diff,-0.122,3,-0.1218353618547028,0.00016463814529719956,PASS
+Sec 4.4 SUBJ5 alignment A M4_walk_tc_qdiv,z3w,est,0.146,3,0.1462896116565246,0.00028961165652460763,PASS
+Sec 4.4 SUBJ5 alignment A M4_walk_tc_qdiv lo,z3w,lo,0.103,3,0.1031182944565812,0.0001182944565812083,PASS
+Sec 4.4 SUBJ5 alignment A M4_walk_tc_qdiv hi,z3w,hi,0.182,3,0.1818227180631345,0.0001772819368655032,PASS
+Sec 4.4 LOCO alignment A M4_walk_tc_qdiv,z3w,est,0.156,3,0.1556176075230249,0.0003823924769751075,PASS
+Sec 4.4 LOCO alignment A M4_walk_tc_qdiv lo,z3w,lo,0.116,3,0.1162587659906463,0.00025876599064629524,PASS
+Sec 4.4 LOCO alignment A M4_walk_tc_qdiv hi,z3w,hi,0.195,3,0.1950281252893476,2.8125289347591398e-05,PASS
+Sec 4.4 share multi-label M4 SUBJ5,z3ws,share_with_multiple_predicted_labels,0.88,2,0.8838709677419354,0.003870967741935405,PASS
+Sec 4.4 share multi-label M7 SUBJ5,z3ws,share_with_multiple_predicted_labels,0.0,2,0.0,0.0,PASS
+Sec 4.4 share multi-label M4 LOCO,z3ws,share_with_multiple_predicted_labels,0.95,2,0.9516129032258064,0.001612903225806428,PASS
+Sec 4.4 share multi-label M7 LOCO,z3ws,share_with_multiple_predicted_labels,0.0,2,0.0,0.0,PASS
+Sec 4.4 LOCO homogeneous acc M4,z3ws,acc_participant_mean,0.616,3,0.6155397343705153,0.00046026562948464633,PASS
+Sec 4.4 LOCO homogeneous acc M7,z3ws,acc_participant_mean,0.711,3,0.7111111111111111,0.00011111111111117289,PASS
+Table 6 SUBJ5 speed_LR multi walk,h4,A0,0.518,3,0.518,0.0,PASS
+Table 6 SUBJ5 speed_LR multi subject,h4,A1,0.401,3,0.401,0.0,PASS
+Table 6 SUBJ5 speed_LR multi H4,h4,A2,0.513,3,0.513,0.0,PASS
+Table 6 SUBJ5 speed_LR single walk,h4,A0,0.436,3,0.436,0.0,PASS
+Table 6 SUBJ5 speed_LR single subject,h4,A1,0.428,3,0.428,0.0,PASS
+Table 6 SUBJ5 speed_LR single H4,h4,A2,0.431,3,0.431,0.0,PASS
+Table 6 SUBJ5 bio_HGB multi walk,h4,A0,0.592,3,0.592,0.0,PASS
+Table 6 SUBJ5 bio_HGB multi subject,h4,A1,0.393,3,0.393,0.0,PASS
+Table 6 SUBJ5 bio_HGB multi H4,h4,A2,0.59,3,0.59,0.0,PASS
+Table 6 SUBJ5 bio_HGB single walk,h4,A0,0.542,3,0.542,0.0,PASS
+Table 6 SUBJ5 bio_HGB single subject,h4,A1,0.556,3,0.556,0.0,PASS
+Table 6 SUBJ5 bio_HGB single H4,h4,A2,0.546,3,0.546,0.0,PASS
+Table 6 SUBJ5 magf_LR multi walk,h4,A0,0.549,3,0.549,0.0,PASS
+Table 6 SUBJ5 magf_LR multi subject,h4,A1,0.423,3,0.423,0.0,PASS
+Table 6 SUBJ5 magf_LR multi H4,h4,A2,0.553,3,0.553,0.0,PASS
+Table 6 SUBJ5 magf_LR single walk,h4,A0,0.516,3,0.516,0.0,PASS
+Table 6 SUBJ5 magf_LR single subject,h4,A1,0.535,3,0.535,0.0,PASS
+Table 6 SUBJ5 magf_LR single H4,h4,A2,0.533,3,0.533,0.0,PASS
+Table 6 LOCO speed_LR multi walk,h4,A0,0.48,3,0.48,0.0,PASS
+Table 6 LOCO speed_LR multi subject,h4,A1,0.341,3,0.341,0.0,PASS
+Table 6 LOCO speed_LR multi H4,h4,A2,0.482,3,0.482,0.0,PASS
+Table 6 LOCO speed_LR single walk,h4,A0,0.361,3,0.361,0.0,PASS
+Table 6 LOCO speed_LR single subject,h4,A1,0.356,3,0.356,0.0,PASS
+Table 6 LOCO speed_LR single H4,h4,A2,0.361,3,0.361,0.0,PASS
+Table 6 LOCO bio_HGB multi walk,h4,A0,0.396,3,0.396,0.0,PASS
+Table 6 LOCO bio_HGB multi subject,h4,A1,0.266,3,0.266,0.0,PASS
+Table 6 LOCO bio_HGB multi H4,h4,A2,0.396,3,0.396,0.0,PASS
+Table 6 LOCO bio_HGB single walk,h4,A0,0.277,3,0.277,0.0,PASS
+Table 6 LOCO bio_HGB single subject,h4,A1,0.273,3,0.273,0.0,PASS
+Table 6 LOCO bio_HGB single H4,h4,A2,0.277,3,0.277,0.0,PASS
+Table 6 LOCO magf_LR multi walk,h4,A0,0.445,3,0.445,0.0,PASS
+Table 6 LOCO magf_LR multi subject,h4,A1,0.349,3,0.349,0.0,PASS
+Table 6 LOCO magf_LR multi H4,h4,A2,0.442,3,0.442,0.0,PASS
+Table 6 LOCO magf_LR single walk,h4,A0,0.424,3,0.424,0.0,PASS
+Table 6 LOCO magf_LR single subject,h4,A1,0.433,3,0.433,0.0,PASS
+Table 6 LOCO magf_LR single H4,h4,A2,0.421,3,0.421,0.0,PASS
+Table S5 SUBJ5 unadj_diff,z1p,unadj_diff,-0.106,3,-0.105651743209888,0.00034825679011199484,PASS
+Table S5 SUBJ5 unadj_lo,z1p,unadj_lo,-0.162,3,-0.1621898122928661,0.0001898122928661039,PASS
+Table S5 SUBJ5 unadj_hi,z1p,unadj_hi,-0.051,3,-0.050571187834804,0.0004288121651959964,PASS
+Table S5 SUBJ5 beta_hc3_lo,z1p,beta_hc3_lo,-0.182,3,-0.1816374529496781,0.00036254705032190415,PASS
+Table S5 SUBJ5 beta_hc3_hi,z1p,beta_hc3_hi,-0.064,3,-0.0642565797049221,0.0002565797049220997,PASS
+Table S5 SUBJ5 beta_std,z1p,beta_std,-1.02,2,-1.0159506931750235,0.004049306824976506,PASS
+Table S5 SUBJ5 perm_p_one_sided,z1p,perm_p_one_sided,0.0005,4,0.0004997501249375,2.498750625000174e-07,PASS
+Table S5 SUBJ5 match_att,z1p,match_att,-0.138,3,-0.1381112119758657,0.00011121197586569376,PASS
+Table S5 SUBJ5 match_lo,z1p,match_lo,-0.238,3,-0.2377362743689103,0.0002637256310897007,PASS
+Table S5 SUBJ5 match_hi,z1p,match_hi,-0.015,3,-0.0145075284982268,0.0004924715017731989,PASS
+Table S5 SUBJ5 strat_est,z1p,strat_est,-0.115,3,-0.115385370938761,0.0003853709387609955,PASS
+Table S5 SUBJ5 strat_lo,z1p,strat_lo,-0.178,3,-0.178356733071071,0.00035673307107100816,PASS
+Table S5 SUBJ5 strat_hi,z1p,strat_hi,-0.064,3,-0.0637344525370751,0.0002655474629248977,PASS
+Table S5 LOCO unadj_diff,z1p,unadj_diff,-0.06,3,-0.0599966579373611,3.3420626388974695e-06,PASS
+Table S5 LOCO unadj_lo,z1p,unadj_lo,-0.111,3,-0.1110906787439519,9.06787439518969e-05,PASS
+Table S5 LOCO unadj_hi,z1p,unadj_hi,-0.012,3,-0.0118539104866486,0.00014608951335139987,PASS
+Table S5 LOCO beta_hc3_lo,z1p,beta_hc3_lo,-0.114,3,-0.113671363997248,0.0003286360027520002,PASS
+Table S5 LOCO beta_hc3_hi,z1p,beta_hc3_hi,0.0,3,0.0003669890884785,0.0003669890884785,PASS
+Table S5 LOCO beta_std,z1p,beta_std,-0.5,2,-0.4965396502798854,0.0034603497201146083,PASS
+Table S5 LOCO perm_p_one_sided,z1p,perm_p_one_sided,0.016,3,0.015992003998001,7.996001999001356e-06,PASS
+Table S5 LOCO match_att,z1p,match_att,-0.078,3,-0.0783764042417327,0.00037640424173270015,PASS
+Table S5 LOCO match_lo,z1p,match_lo,-0.193,3,-0.1931777939954032,0.00017779399540318597,PASS
+Table S5 LOCO match_hi,z1p,match_hi,0.072,3,0.0716860623813964,0.00031393761860359914,PASS
+Table S5 LOCO strat_est,z1p,strat_est,-0.045,3,-0.0446562020626822,0.0003437979373177996,PASS
+Table S5 LOCO strat_lo,z1p,strat_lo,-0.105,3,-0.1049647930223631,3.520697763689795e-05,PASS
+Table S5 LOCO strat_hi,z1p,strat_hi,0.002,3,0.0016175207224209,0.00038247927757910014,PASS
+Table S5 SUBJ5 G1 walk-weighted OLS,z1s,estimate,-0.12,3,-0.1200406290120602,4.062901206020042e-05,PASS
+Table S5 SUBJ5 G1 walk-weighted OLS lo,z1s,lo,-0.174,3,-0.1742962802317971,0.00029628023179711915,PASS
+Table S5 SUBJ5 G1 walk-weighted OLS hi,z1s,hi,-0.065,3,-0.0654319721407015,0.0004319721407014948,PASS
+Table S5 SUBJ5 G2 continuous minority fraction (coef per unit mf),z1s,estimate,-0.274,3,-0.2737788821792001,0.00022111782079992093,PASS
+Table S5 SUBJ5 G2 continuous minority fraction (coef per unit mf) lo,z1s,lo,-0.402,3,-0.4021185616315492,0.00011856163154916333,PASS
+Table S5 SUBJ5 G2 continuous minority fraction (coef per unit mf) hi,z1s,hi,-0.143,3,-0.1432821443328502,0.0002821443328502038,PASS
+Table S5 SUBJ5 G3 outcome dMAE (positive = aggregation worse),z1s,estimate,0.195,3,0.1953011979409989,0.00030119794099889297,PASS
+Table S5 SUBJ5 G3 outcome dMAE (positive = aggregation worse) lo,z1s,lo,0.121,3,0.1210611223089013,6.11223089013041e-05,PASS
+Table S5 SUBJ5 G3 outcome dMAE (positive = aggregation worse) hi,z1s,hi,0.275,3,0.2748582561895279,0.00014174381047210582,PASS
+Table S5 SUBJ5 G4 model speed_LR,z1s,estimate,-0.106,3,-0.1056031408626384,0.00039685913736159373,PASS
+Table S5 SUBJ5 G4 model speed_LR lo,z1s,lo,-0.209,3,-0.2089700739298552,2.9926070144792316e-05,PASS
+Table S5 SUBJ5 G4 model speed_LR hi,z1s,hi,-0.006,3,-0.0057384358212498,0.0002615641787502001,PASS
+Table S5 SUBJ5 G4 model bio_LR,z1s,estimate,-0.093,3,-0.0927006248241583,0.00029937517584169293,PASS
+Table S5 SUBJ5 G4 model bio_LR lo,z1s,lo,-0.196,3,-0.1956177205664147,0.0003822794335853197,PASS
+Table S5 SUBJ5 G4 model bio_LR hi,z1s,hi,0.003,3,0.0028365975119774,0.0001634024880226002,PASS
+Table S5 SUBJ5 G4 model bio_HGB,z1s,estimate,-0.185,3,-0.1850070208588289,7.0208588288933615e-06,PASS
+Table S5 SUBJ5 G4 model bio_HGB lo,z1s,lo,-0.27,3,-0.2703237839509092,0.00032378395090920664,PASS
+Table S5 SUBJ5 G4 model bio_HGB hi,z1s,hi,-0.097,3,-0.0969642545800676,3.5745419932398104e-05,PASS
+Table S5 SUBJ5 G4 model magf_focal,z1s,estimate,-0.108,3,-0.1084772787635747,0.0004772787635747011,PASS
+Table S5 SUBJ5 G4 model magf_focal lo,z1s,lo,-0.202,3,-0.2021694505673869,0.00016945056738687514,PASS
+Table S5 SUBJ5 G4 model magf_focal hi,z1s,hi,-0.012,3,-0.0122844833998809,0.00028448339988089953,PASS
+Table S5 SUBJ5 G5 incl. magf_focal_tc,z1s,estimate,-0.121,3,-0.1208280050594667,0.00017199494053329878,PASS
+Table S5 SUBJ5 G5 incl. magf_focal_tc lo,z1s,lo,-0.176,3,-0.1763507713549877,0.0003507713549877056,PASS
+Table S5 SUBJ5 G5 incl. magf_focal_tc hi,z1s,hi,-0.067,3,-0.067055625751631,5.5625751630997144e-05,PASS
+Table S5 SUBJ5 G6 all cohorts incl. PD-GaM (cohort FE),z1s,estimate,-0.134,3,-0.1342174413358502,0.00021744133585019365,PASS
+Table S5 SUBJ5 G6 all cohorts incl. PD-GaM (cohort FE) lo,z1s,lo,-0.192,3,-0.1919539454015563,4.605459844370108e-05,PASS
+Table S5 SUBJ5 G6 all cohorts incl. PD-GaM (cohort FE) hi,z1s,hi,-0.077,3,-0.0769110207014791,8.897929852090536e-05,PASS
+Table S5 SUBJ5 S mean dacc in homogeneous (eligible cohorts),z1s,estimate,0.006,3,0.0055283600024937,0.00047163999750630004,PASS
+Table S5 SUBJ5 S mean dacc in homogeneous (eligible cohorts) lo,z1s,lo,-0.017,3,-0.0169527431211511,4.725687884890237e-05,PASS
+Table S5 SUBJ5 S mean dacc in homogeneous (eligible cohorts) hi,z1s,hi,0.028,3,0.0284159148592477,0.00041591485924770064,PASS
+Table S5 SUBJ5 S mean dacc in mixed (eligible cohorts),z1s,estimate,-0.1,3,-0.1001233832073943,0.00012338320739430086,PASS
+Table S5 SUBJ5 S mean dacc in mixed (eligible cohorts) lo,z1s,lo,-0.145,3,-0.1449488150459156,5.118495408437673e-05,PASS
+Table S5 SUBJ5 S mean dacc in mixed (eligible cohorts) hi,z1s,hi,-0.053,3,-0.0531749110865704,0.00017491108657040344,PASS
+Table S5 LOCO G1 walk-weighted OLS,z1s,estimate,-0.034,3,-0.0338941665638439,0.00010583343615610391,PASS
+Table S5 LOCO G1 walk-weighted OLS lo,z1s,lo,-0.115,3,-0.1149046134941146,9.538650588540587e-05,PASS
+Table S5 LOCO G1 walk-weighted OLS hi,z1s,hi,0.029,3,0.0293585904413374,0.00035859044133739956,PASS
+Table S5 LOCO G2 continuous minority fraction (coef per unit mf),z1s,estimate,-0.121,3,-0.1213656073442999,0.00036560734429989805,PASS
+Table S5 LOCO G2 continuous minority fraction (coef per unit mf) lo,z1s,lo,-0.244,3,-0.2444057002940633,0.0004057002940633103,PASS
+Table S5 LOCO G2 continuous minority fraction (coef per unit mf) hi,z1s,hi,-0.015,3,-0.0154064388580275,0.00040643885802750003,PASS
+Table S5 LOCO G3 outcome dMAE (positive = aggregation worse),z1s,estimate,0.106,3,0.1057886333945169,0.0002113666054830987,PASS
+Table S5 LOCO G3 outcome dMAE (positive = aggregation worse) lo,z1s,lo,0.042,3,0.0420273090226159,2.7309022615898404e-05,PASS
+Table S5 LOCO G3 outcome dMAE (positive = aggregation worse) hi,z1s,hi,0.174,3,0.1743476319556887,0.00034763195568870975,PASS
+Table S5 LOCO G4 model speed_LR,z1s,estimate,-0.13,3,-0.1300369769354833,3.697693548329606e-05,PASS
+Table S5 LOCO G4 model speed_LR lo,z1s,lo,-0.269,3,-0.2685724900290031,0.0004275099709969421,PASS
+Table S5 LOCO G4 model speed_LR hi,z1s,hi,0.013,3,0.0131340065897206,0.00013400658972060123,PASS
+Table S5 LOCO G4 model bio_LR,z1s,estimate,0.005,3,0.0048289167516264,0.00017108324837360016,PASS
+Table S5 LOCO G4 model bio_LR lo,z1s,lo,-0.064,3,-0.0638530373159556,0.00014696268404440493,PASS
+Table S5 LOCO G4 model bio_LR hi,z1s,hi,0.065,3,0.0649714738076994,2.8526192300606934e-05,PASS
+Table S5 LOCO G4 model bio_HGB,z1s,estimate,-0.077,3,-0.0769993444176269,6.55582373096375e-07,PASS
+Table S5 LOCO G4 model bio_HGB lo,z1s,lo,-0.155,3,-0.1552496671285911,0.0002496671285910912,PASS
+Table S5 LOCO G4 model bio_HGB hi,z1s,hi,-0.007,3,-0.0071404700359935,0.00014047003599350003,PASS
+Table S5 LOCO G4 model magf_focal,z1s,estimate,-0.024,3,-0.0244013452160551,0.0004013452160550983,PASS
+Table S5 LOCO G4 model magf_focal lo,z1s,lo,-0.114,3,-0.1135477677009407,0.00045223229905930196,PASS
+Table S5 LOCO G4 model magf_focal hi,z1s,hi,0.061,3,0.0612936781893705,0.000293678189370504,PASS
+Table S5 LOCO G5 incl. magf_focal_tc,z1s,estimate,-0.083,3,-0.0830415008967174,4.150089671739465e-05,PASS
+Table S5 LOCO G5 incl. magf_focal_tc lo,z1s,lo,-0.133,3,-0.1326676402144784,0.0003323597855215965,PASS
+Table S5 LOCO G5 incl. magf_focal_tc hi,z1s,hi,-0.036,3,-0.0356867149919764,0.0003132850080235991,PASS
+Table S5 LOCO G6 all cohorts incl. PD-GaM (cohort FE),z1s,estimate,-0.056,3,-0.0559887196846964,1.1280315303598132e-05,PASS
+Table S5 LOCO G6 all cohorts incl. PD-GaM (cohort FE) lo,z1s,lo,-0.11,3,-0.1104291723544253,0.0004291723544253001,PASS
+Table S5 LOCO G6 all cohorts incl. PD-GaM (cohort FE) hi,z1s,hi,-0.009,3,-0.008831375937285,0.00016862406271499902,PASS
+Table S5 LOCO S mean dacc in homogeneous (eligible cohorts),z1s,estimate,0.002,3,0.002092275897112,9.227589711199987e-05,PASS
+Table S5 LOCO S mean dacc in homogeneous (eligible cohorts) lo,z1s,lo,-0.028,3,-0.0279429598967951,5.7040103204900744e-05,PASS
+Table S5 LOCO S mean dacc in homogeneous (eligible cohorts) hi,z1s,hi,0.032,3,0.0317958603896103,0.00020413961038970307,PASS
+Table S5 LOCO S mean dacc in mixed (eligible cohorts),z1s,estimate,-0.058,3,-0.0579043820402491,9.561795975090298e-05,PASS
+Table S5 LOCO S mean dacc in mixed (eligible cohorts) lo,z1s,lo,-0.099,3,-0.0988789537851142,0.00012104621488580325,PASS
+Table S5 LOCO S mean dacc in mixed (eligible cohorts) hi,z1s,hi,-0.021,3,-0.0212456365149799,0.00024563651497989947,PASS
+Table S6 SUBJ5 3DGait diff,z1w,diff,-0.139,3,-0.1390833333333333,8.33333333332964e-05,PASS
+Table S6 SUBJ5 3DGait lo,z1w,diff_lo,-0.227,3,-0.2270624586640211,6.245866402110334e-05,PASS
+Table S6 SUBJ5 3DGait hi,z1w,diff_hi,-0.05,3,-0.0504030602073365,0.0004030602073364989,PASS
+Table S6 SUBJ5 3DGait g,z1w,hedges_g,-1.09,2,-1.0906862983777543,0.0006862983777542464,PASS
+Table S6 SUBJ5 BMCLab diff,z1w,diff,-0.125,3,-0.1247853501167124,0.00021464988328759316,PASS
+Table S6 SUBJ5 BMCLab lo,z1w,diff_lo,-0.186,3,-0.1861746871135663,0.00017468711356630195,PASS
+Table S6 SUBJ5 BMCLab hi,z1w,diff_hi,-0.056,3,-0.0562138907155597,0.00021389071555969613,PASS
+Table S6 SUBJ5 BMCLab g,z1w,hedges_g,-1.65,2,-1.6507791722926068,0.0007791722926069333,PASS
+Table S6 SUBJ5 T-SDU-PD diff,z1w,diff,-0.061,3,-0.0605435865007502,0.000456413499249797,PASS
+Table S6 SUBJ5 T-SDU-PD lo,z1w,diff_lo,-0.156,3,-0.1564399092451575,0.00043990924515749374,PASS
+Table S6 SUBJ5 T-SDU-PD hi,z1w,diff_hi,0.039,3,0.0394549568900007,0.00045495689000069756,PASS
+Table S6 SUBJ5 T-SDU-PD g,z1w,hedges_g,-0.56,2,-0.5592543562665829,0.0007456437334171229,PASS
+Table S6 LOCO 3DGait diff,z1w,diff,-0.085,3,-0.0851875,0.00018749999999999323,PASS
+Table S6 LOCO 3DGait lo,z1w,diff_lo,-0.157,3,-0.1567517942583732,0.0002482057416267891,PASS
+Table S6 LOCO 3DGait hi,z1w,diff_hi,-0.013,3,-0.0130897321428571,8.973214285709977e-05,PASS
+Table S6 LOCO 3DGait g,z1w,hedges_g,-0.73,2,-0.730311176774312,0.0003111767743120275,PASS
+Table S6 LOCO BMCLab diff,z1w,diff,-0.039,3,-0.0390749362401749,7.493624017489847e-05,PASS
+Table S6 LOCO BMCLab lo,z1w,diff_lo,-0.138,3,-0.1384287101863218,0.00042871018632179014,PASS
+Table S6 LOCO BMCLab hi,z1w,diff_hi,0.049,3,0.048784723816556,0.0002152761834440034,PASS
+Table S6 LOCO BMCLab g,z1w,hedges_g,-0.35,2,-0.3446645518900355,0.005335448109964502,MANUSCRIPT_ROUNDING_DISCREPANCY
+Table S6 LOCO T-SDU-PD diff,z1w,diff,0.013,3,0.0125038276021394,0.0004961723978606,PASS
+Table S6 LOCO T-SDU-PD lo,z1w,diff_lo,-0.114,3,-0.1135263252842454,0.00047367471575460174,PASS
+Table S6 LOCO T-SDU-PD hi,z1w,diff_hi,0.141,3,0.1408172522019209,0.00018274779807908592,PASS
+Table S6 LOCO T-SDU-PD g,z1w,hedges_g,0.1,2,0.0999143501767616,8.56498232384012e-05,PASS

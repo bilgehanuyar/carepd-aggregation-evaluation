@@ -1,0 +1,6 @@
+cohort,participants,walks,walks_per_participant_median,walks_min,walks_max,single_walk,mixed,homogeneous,mixed_modal_share_mean
+3DGait,43,90,2.0,1,4,2,16,25,0.5
+BMCLab,23,779,37.0,8,43,0,8,15,0.537
+PD-GaM,30,1701,56.0,48,67,0,29,1,0.593
+T-SDU-PD,14,381,26.0,1,58,1,9,4,0.733
+Total,110,2951,26.0,1,67,3,62,45,0.582

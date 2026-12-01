@@ -1,0 +1,11 @@
+protocol,analysis,n,n_mixed,estimate,lo,hi,cohort,modal_share,acc_walk,acc_subj,frac_walk_above_ceiling
+SUBJ5,posthoc_a excl 3DGait (BMCLab+T-SDU-PD),36,17.0,-0.10335677295312339,-0.1656429133203175,-0.044601582440599634,,,,,
+SUBJ5,posthoc_b headroom mixed: modal_share - acc_walk,16,,,,,3DGait,0.5,0.5411458333333332,0.3848958333333333,0.5625
+SUBJ5,posthoc_b headroom mixed: modal_share - acc_walk,8,,,,,BMCLab,0.53727576260471,0.45095549496865284,0.35622176452768556,0.5
+SUBJ5,posthoc_b headroom mixed: modal_share - acc_walk,29,,,,,PD-GaM,0.5929529097586744,0.6771780370012024,0.5054175236304663,0.7586206896551724
+SUBJ5,posthoc_b headroom mixed: modal_share - acc_walk,9,,,,,T-SDU-PD,0.7331683070674105,0.39587238698577004,0.3907388533950727,0.1111111111111111
+LOCO,posthoc_a excl 3DGait (BMCLab+T-SDU-PD),36,17.0,-0.01620819466029763,-0.10258579495376177,0.055372453336381654,,,,,
+LOCO,posthoc_b headroom mixed: modal_share - acc_walk,16,,,,,3DGait,0.5,0.46562500000000007,0.3734375,0.5625
+LOCO,posthoc_b headroom mixed: modal_share - acc_walk,8,,,,,BMCLab,0.53727576260471,0.33437964280069543,0.32779654654654655,0.25
+LOCO,posthoc_b headroom mixed: modal_share - acc_walk,29,,,,,PD-GaM,0.5929529097586744,0.5350676852425769,0.45536112864562406,0.3448275862068966
+LOCO,posthoc_b headroom mixed: modal_share - acc_walk,9,,,,,T-SDU-PD,0.7331683070674105,0.3942758171873856,0.3517002797101599,0.1111111111111111

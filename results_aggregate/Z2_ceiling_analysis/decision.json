@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "a_A_positive_both": true,
+    "b_MS_below_half_both": true,
+    "c_A_positive_SUBJ5_excl3DGait": true
+  },
+  "largely_mathematical_condition": false,
+  "verdict": "BEYOND",
+  "consequence": "originality plausible; Z3/Z4 only with user approval",
+  "plan_sha256": "879029e2c7c3c42c26b1745c01391867255ee1d76d39597e00ed9cd9f95ae4b8",
+  "B": 2000,
+  "seed": 20261014
+}

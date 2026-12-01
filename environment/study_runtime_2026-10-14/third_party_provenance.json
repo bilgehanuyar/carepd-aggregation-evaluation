@@ -1,0 +1,27 @@
+{
+  "CARE-PD_github": {
+    "url": "https://github.com/TaatiTeam/CARE-PD",
+    "commit": "9bc22b0258b15369cd8b62f2de20c70b3754349f",
+    "license": "MIT (code)"
+  },
+  "shen_codabench": {
+    "url": "https://github.com/jlshen025/codabench",
+    "commit": "a3c7ad5d226e09e9151d7ba59ce765e37315a91a",
+    "license": "MIT"
+  },
+  "CARE-PD_hf_dataset": {
+    "repo": "vida-adl/CARE-PD",
+    "revision_sha_at_archiving": "d53fe929aaacbd6822bcad5ef2b1d215401800b7",
+    "last_modified": "2026-05-08 00:38:25+00:00",
+    "license_tag": "cc-by-nc-nd-4.0",
+    "note": "Revision was not pinned at download time (14 Oct 2026); last_modified precedes the download, so this is presumed to be the revision used. Verify with raw_data_sha256.csv."
+  },
+  "pretrained_checkpoint": {
+    "file": "motionagformer-s-h36m.pth.tr",
+    "md5": "2c0d06b6a60610f080661c46c6f5f231",
+    "source": "CARE-PD Pretrained_checkpoints.zip via gdown id 1n-iZFKWmcy6UIQgW9YAkT4Y2DQILSIrp"
+  },
+  "J_regressor": {
+    "md5": "57176924f79106f64dcafd64d4a1df6d"
+  }
+}

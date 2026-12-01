@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "i_both_CI_below_0": true,
+    "ii_both_beta_le_-0.05": true,
+    "iii_match_or_strat_consistent": true,
+    "iv_no_cohort_opposite": true
+  },
+  "vanished_condition": false,
+  "verdict": "ROBUST",
+  "consequence": "recommend Z2-Z4 pending user approval",
+  "plan_sha256": "95671abfbcb22ab20f49d9826d0670b010d09edbabfcb3318b01b0d728e01621",
+  "B": 2000,
+  "seed": 20261014
+}

@@ -1,0 +1,10 @@
+file,status,shape
+Table2_walk_level_baselines.csv,IDENTICAL,"(13, 8)"
+Table3_unified_inference_Z4.csv,IDENTICAL,"(20, 9)"
+Table4_decomposition_Z2.csv,IDENTICAL,"(6, 21)"
+Table5_Z3_postprocessing_metrics.csv,IDENTICAL,"(42, 7)"
+Table6_H4_negative_result.csv,IDENTICAL,"(24, 8)"
+TableS1_SYNTHETIC_homogenization_dose.csv,IDENTICAL,"(20, 23)"
+TableS2_decomposition_by_cohort_model.csv,IDENTICAL,"(16, 9)"
+TableS3_Z3_contrasts_B1000.csv,IDENTICAL,"(24, 6)"
+TableS4_Z3_within_participant.csv,IDENTICAL,"(14, 6)"

@@ -172,3 +172,6 @@ test_reports/MANUSCRIPT_ROUNDING_ERRATA.md,988,8a62af96a38c112e075bb6be549cf0149
 test_reports/quick/figure_comparison.csv,342,818e9ba64005e81876024482a2c95321c6ee500fed96ed5189bfaafd12891c47,,,OK
 test_reports/quick/manuscript_value_checks.csv,46221,c53f4f8de8ec0254cda6fe3f3af7b0c6f76d710fc41e31e35657b6f0b5fc0fd9,,,OK
 test_reports/quick/table_comparison.csv,507,fd2515346b8587ced03c7111d38d70ae543a98d91232aa6befc33ea30241d88c,,,OK
+code/manuscript_pmea/make_figures.py,14716,86a11caa815b2f6b2b62c8d9d2bdf51c56b590e19e4d262df06e2f7fc42a12b5,,,"OK (manuscript figure/table code, no data)"
+code/manuscript_pmea/prep_tables.py,18745,6ee2dedee992d30a6cb0a43f2aa9b9ca1d6bdb227143512402697e069cfc6d33,,,"OK (manuscript figure/table code, no data)"
+code/manuscript_pmea/README.md,568,23fd97809e431597c0438c902061c2016eb6d3d5d478c3c774bae2f066bc0de0,,,"OK (manuscript figure/table code, no data)"

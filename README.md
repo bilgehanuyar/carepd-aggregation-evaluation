@@ -44,6 +44,8 @@ Details: [`README_REPRODUCE.md`](README_REPRODUCE.md) and [`REPRODUCIBILITY_LIMI
 | Unified inference | Cohort-stratified participant-cluster bootstrap (B = 2000) with Holm correction over the primary contrasts | `code/portable/analysis/Z4_synthesis/` | — |
 | Adaptive aggregation (negative result) | Heterogeneity-adaptive aggregation rule selected on inner folds only | `code/portable/src/h4/` | `analysis_plans/h4_pilot/` |
 
+`code/manuscript_pmea/` regenerates the figures and tables of the Physiological Measurement manuscript from aggregate results.
+
 `code/original/` holds byte-identical copies of the study code. `code/portable/` holds the same code with the hard-coded project root replaced by the environment variable `CAREPD_ROOT` (every change is listed in `code/PATCHES.md`).
 
 ## Data
